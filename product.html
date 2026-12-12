@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vermicompost — Product page · Krushi Pranali</title>
+  <meta name="description" content="Krushi Pranali Vermicompost: organic, nutrient-rich soil fertiliser made by earthworms from 100% desi cow dung.">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Baloo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=17">
+</head>
+<body class="page-product">
+
+<header class="topbar" id="top">
+  <div class="wrap topbar__in">
+    <a href="index.html" class="brand"><img src="assets/logo.png" alt="" width="34" height="34"><span data-i18n="brand">Krushi Pranali</span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html" data-i18n="nav.organic">Organic Farming</a>
+      <a href="product.html" class="is-active" data-i18n="nav.product">Vermicompost</a>
+      <a href="index.html#enquiry" data-i18n="nav.enquiry">Enquiry</a>
+    </nav>
+    <div class="topbar__actions">
+      <button class="pill pill--ghost js-lang" aria-label="Switch language">EN ⇄ मराठी</button>
+      <button class="bagbtn" id="bagBtn" aria-label="Open bag">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span class="bagbtn__count" id="bagCount">0</span>
+      </button>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===== BUY BOX ===== -->
+<section class="pdp">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html" data-i18n="crumb.home">Home</a> / <a href="product.html" data-i18n="crumb.products">Products</a> / <b data-i18n="nav.product">Vermicompost</b></p>
+
+    <div class="pdp__grid">
+      <div class="gallery">
+        <div class="gallery__main">
+          <span class="badge" data-i18n="badge">100% desi cow dung</span>
+          <img id="mainImg" src="assets/pack-garden.jpg" alt="Krushi Pranali Vermicompost pack in a garden">
+        </div>
+        <div class="gallery__thumbs" id="thumbs">
+          <button class="is-active" data-src="assets/pack-garden.jpg" aria-label="Photo 1"><img src="assets/pack-garden.jpg" alt="Pack in a garden"></button>
+          <button data-src="assets/compost-hand.jpg" aria-label="Photo 2"><img src="assets/compost-hand.jpg" alt="Vermicompost in hand"></button>
+          <button data-src="assets/pack-hand.jpg" aria-label="Photo 3"><img src="assets/pack-hand.jpg" alt="Pack held in hand"></button>
+          <button data-src="assets/pack-table.jpg" aria-label="Photo 4"><img src="assets/pack-table.jpg" alt="Pack on a table"></button>
+          <button data-src="assets/pack-two.jpg" aria-label="Photo 5"><img src="assets/pack-two.jpg" alt="Two packs"></button>
+        </div>
+      </div>
+
+      <div class="buy">
+        <p class="kicker" data-i18n="madeby">Made by Krushi Pranali</p>
+        <h1 class="buy__title" data-i18n="product">Vermicompost</h1>
+        <p class="buy__lede" data-i18n="pdp.lede">An organic, nutrient-rich soil fertiliser and conditioner, made by earthworms from 100% desi cow dung, crop residue and leaves.</p>
+        <ul class="tags">
+          <li data-i18n="tag.slow">Slow-release</li>
+          <li data-i18n="tag.burn">Non-burning</li>
+          <li data-i18n="tag.npk">N · P · K + micronutrients</li>
+          <li data-i18n="tag.pots">Pots to fields</li>
+        </ul>
+
+        <p class="eyebrow" data-i18n="choose">Choose a pack</p>
+        <div class="packs" id="packs" role="radiogroup">
+          <button class="pack" role="radio" data-pack="1kg" aria-checked="false">
+            <span class="pack__row"><b>1 kg</b><b>₹99</b></span>
+            <small data-i18n="pack.1">Pots &amp; balconies</small>
+          </button>
+          <button class="pack" role="radio" data-pack="2kg" aria-checked="false">
+            <span class="pack__row"><b>2 kg</b><b>₹189</b></span>
+            <small data-i18n="pack.2">Terraces &amp; small beds</small>
+          </button>
+          <button class="pack is-active" role="radio" data-pack="5kg" aria-checked="true">
+            <span class="pack__row"><b>5 kg</b><b>₹399</b></span>
+            <small data-i18n="pack.5">Kitchen gardens · best value</small>
+          </button>
+          <button class="pack" role="radio" data-pack="bulk" aria-checked="false">
+            <span class="pack__row"><b data-i18n="bulk">Bulk</b><b data-i18n="onreq">On request</b></span>
+            <small data-i18n="pack.bulk">Farms &amp; nurseries · ask for price</small>
+          </button>
+        </div>
+
+        <div class="qtyrow">
+          <div class="stepper" id="stepper">
+            <button aria-label="Decrease" data-step="-1">−</button>
+            <output id="qty">1</output>
+            <button aria-label="Increase" data-step="1">+</button>
+          </div>
+          <div class="total"><small data-i18n="total">Total</small><strong id="total">₹399</strong></div>
+        </div>
+
+        <div class="ctas ctas--buy">
+          <button class="btn btn--cream btn--grow" id="buyNow"><span data-i18n="buynow">Buy now</span> · <span class="js-price">₹399</span></button>
+          <button class="btn btn--outline" id="addBag" data-i18n="addbag">Add to bag</button>
+        </div>
+
+        <dl class="facts">
+          <div><dt data-i18n="delivery">Delivery</dt><dd>[DELIVERY AREAS &amp; TIME]</dd></div>
+          <div><dt data-i18n="payment">Payment</dt><dd>[UPI / COD / CARD]</dd></div>
+          <div><dt data-i18n="bulkorders">Bulk orders</dt><dd><a href="index.html?need=bulk#enquiry" data-i18n="bulkorders.v">Farms &amp; nurseries welcome</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <div class="hill hill--pdp" data-hill="0:96,0.2:92,0.42:90,0.58:78,0.7:82,0.85:92,1:88" aria-hidden="true">
+    <svg class="t" data-x="0"><use href="#w-tree"/></svg>
+    <svg class="t" data-x="0.065"><use href="#w-harvest"/></svg>
+    <svg class="w" data-x="0.145"><use href="#w-cow"/></svg>
+    <svg class="t" data-x="0.225"><use href="#w-tree"/></svg>
+    <svg class="h" data-x="0.283"><use href="#w-hut"/></svg>
+    <svg class="h" data-x="0.338"><use href="#w-hut"/></svg>
+    <svg class="t" data-x="0.402"><use href="#w-crop"/></svg>
+    <svg class="t" data-x="0.455"><use href="#w-tree"/></svg>
+    <svg class="t" data-x="0.515"><use href="#w-carrier"/></svg>
+    <svg class="t" data-x="0.57"><use href="#w-umbrella"/></svg>
+    <svg class="t" data-x="0.63"><use href="#w-tree"/></svg>
+    <svg class="w" data-x="0.71"><use href="#w-cow"/></svg>
+    <svg class="f" data-x="0.80"><use href="#w-feed"/></svg>
+    <svg class="t" data-x="0.87"><use href="#w-tree"/></svg>
+    <svg class="t" data-x="0.93"><use href="#w-crop"/></svg>
+    <svg class="t" data-x="0.985"><use href="#w-tree"/></svg>
+  </div>
+</section>
+
+<!-- ===== 10 CM · WHAT ===== -->
+<section class="band band--soil" id="what">
+  <div class="wrap band__grid">
+    <div class="bigword">
+      <p class="eyebrow">10 cm</p>
+      <p class="bigword__word" data-i18n="what">What</p>
+      <p class="bigword__sub" data-i18n="what.sub">is it?</p>
+    </div>
+    <div class="band__body">
+      <h2 class="h3" data-i18n="what.h">Soil food, made by earthworms.</h2>
+      <p data-i18n="what.p1">Vermicompost is an organic, nutrient-rich soil fertiliser and conditioner. It is produced by earthworms, such as red wigglers, breaking down cow dung, vegetable scraps, crop residue and bedding materials.</p>
+      <p data-i18n="what.p2">The result is dark, crumbly compost that improves the physical, chemical and biological quality of your soil, all from farm waste that would otherwise be thrown away.</p>
+      <ul class="tags tags--soft">
+        <li data-i18n="t.dung">100% desi cow dung</li>
+        <li data-i18n="t.wigglers">Made by red wigglers</li>
+        <li data-i18n="tag.slow">Slow-release</li>
+        <li data-i18n="tag.burn">Non-burning</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 25 CM · WHY ===== -->
+<section class="band band--subsoil" id="why">
+  <div class="wrap">
+    <svg class="worm worm--why" viewBox="0 0 130 50" aria-hidden="true"><path d="M5 30 C25 5, 45 5, 62 25 S100 48, 122 18" fill="none" stroke="#eba487" stroke-width="8" stroke-linecap="round"/><circle cx="122" cy="18" r="6" fill="#eba487"/></svg>
+    <div class="band__grid band__grid--head">
+      <div class="bigword">
+        <p class="eyebrow">25 cm</p>
+        <p class="bigword__word" data-i18n="why">Why</p>
+        <p class="bigword__sub" data-i18n="why.sub">use it?</p>
+      </div>
+      <h2 class="h3 h3--top" data-i18n="why.h">Why your soil will thank you.</h2>
+    </div>
+    <ol class="six">
+      <li><span>01</span><div><b data-i18n="w1">Feeds every crop</b><p data-i18n="w1.p">Nitrogen, phosphorus, potassium, micronutrients and beneficial enzymes.</p></div></li>
+      <li><span>02</span><div><b data-i18n="w2">Raises organic carbon</b><p data-i18n="w2.p">Builds up the organic matter that healthy soil runs on.</p></div></li>
+      <li><span>03</span><div><b data-i18n="w3">Holds more water</b><p data-i18n="w3.p">Especially useful in light soils that are low in organic matter.</p></div></li>
+      <li><span>04</span><div><b data-i18n="w4">Loosens the soil</b><p data-i18n="w4.p">Better texture and aeration, so air and roots move freely.</p></div></li>
+      <li><span>05</span><div><b data-i18n="w5">Wakes up soil life</b><p data-i18n="w5.p">Boosts the activity of helpful microbes underground.</p></div></li>
+      <li><span>06</span><div><b data-i18n="w6">Safe and gentle</b><p data-i18n="w6.p">Non-burning and slow-release, even for indoor pots and seedlings.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== 40 CM · HOW ===== -->
+<section class="band band--worm" id="how">
+  <div class="wrap">
+    <div class="band__grid band__grid--head">
+      <div class="bigword">
+        <p class="eyebrow">40 cm</p>
+        <p class="bigword__word" data-i18n="how">How</p>
+        <p class="bigword__sub" data-i18n="how.sub">to use it?</p>
+      </div>
+      <h2 class="h3 h3--top" data-i18n="how.h">A little goes a long way.</h2>
+    </div>
+    <div class="howcards">
+      <article><i>1</i><h3 data-i18n="h1">Pots &amp; balconies</h3><p data-i18n="h1.p">Mix a few handfuls into potting soil, or sprinkle on top and water in.</p></article>
+      <article><i>2</i><h3 data-i18n="h2">Kitchen gardens</h3><p data-i18n="h2.p">Work into beds before sowing, then top up through the season.</p></article>
+      <article><i>3</i><h3 data-i18n="h3">Fruit trees</h3><p data-i18n="h3.p">Spread in a ring around the root zone, mix lightly and water well.</p></article>
+      <article><i>4</i><h3 data-i18n="h4">Fields</h3><p data-i18n="h4.p">Add during land preparation, or near the base of standing crops.</p></article>
+    </div>
+    <p class="eyebrow eyebrow--when" data-i18n="when">When to add it</p>
+    <div class="when">
+      <div><h3 data-i18n="n1">Before sowing</h3><p data-i18n="n1.p">Mix into the top layer while preparing beds or fields.</p></div>
+      <div><h3 data-i18n="n2">At transplanting</h3><p data-i18n="n2.p">Add a little to each pit or pot before planting.</p></div>
+      <div><h3 data-i18n="n3">Through the season</h3><p data-i18n="n3.p">Top up around plants as they grow and flower.</p></div>
+      <div><h3 data-i18n="n4">Before the monsoon</h3><p data-i18n="n4.p">Spread it early and let the rain carry it to the roots.</p></div>
+    </div>
+    <ul class="tips">
+      <li data-i18n="tip1">Water lightly after applying</li>
+      <li data-i18n="tip2">Keep the pack sealed when not in use</li>
+      <li data-i18n="tip3">Store in a cool, dry place</li>
+      <li data-i18n="tip4">Safe to use with any crop, at any stage</li>
+    </ul>
+  </div>
+</section>
+
+<div class="meadow meadow--pdp" aria-hidden="true">
+  <div class="warli-row">
+    <svg class="t"><use href="#w-tree"/></svg><svg class="g"><use href="#w-grass"/></svg><svg class="p"><use href="#w-plough"/></svg><svg class="t"><use href="#w-crop"/></svg>
+    <svg class="t"><use href="#w-crop"/></svg><svg class="f"><use href="#w-feed"/></svg><svg class="h"><use href="#w-hut"/></svg><svg class="g"><use href="#w-grass"/></svg>
+    <svg class="t"><use href="#w-tree"/></svg><svg class="t"><use href="#w-harvest"/></svg><svg class="w"><use href="#w-cow"/></svg><svg class="t"><use href="#w-crop"/></svg><svg class="t"><use href="#w-tree"/></svg>
+  </div>
+</div>
+
+<!-- ===== DETAILS + FAQ + CTA ===== -->
+<section class="sandbox">
+  <div class="zigline zigline--fill zigline--sand" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h2 class="h2 h2--green" data-i18n="details.h">Product details</h2>
+        <table class="spec">
+          <tr><th>Product</th><td>Vermicompost</td></tr>
+          <tr><th>Made by</th><td>Krushi Pranali</td></tr>
+          <tr><th>Base</th><td>100% desi cow dung, crop residue, leaves</td></tr>
+          <tr><th>Made with</th><td>Earthworms (red wigglers)</td></tr>
+          <tr><th>Nutrients</th><td>N, P, K, micronutrients, beneficial enzymes</td></tr>
+          <tr><th>Formula</th><td>Slow-release, non-burning</td></tr>
+          <tr><th>Suitable for</th><td>Pots, gardens, nurseries, fruit trees, field crops</td></tr>
+          <tr><th>Pack sizes</th><td>1 kg · 2 kg · 5 kg · bulk</td></tr>
+          <tr><th>Storage</th><td>[STORAGE INSTRUCTIONS]</td></tr>
+          <tr><th>Shelf life</th><td>[SHELF LIFE]</td></tr>
+        </table>
+      </div>
+      <div>
+        <h2 class="h2 h2--green" data-i18n="faq.h">Questions</h2>
+        <div class="faq" id="faq">
+          <div class="faq__item is-open">
+            <button class="faq__q" aria-expanded="true" aria-controls="faq0"><span>Is it safe for indoor plants?</span><svg class="faq__chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="faq__a" id="faq0" role="region"><div><p>Yes. Vermicompost is non-burning and slow-release, so it is gentle enough for indoor pots and seedlings.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq1"><span>What is it made from?</span><svg class="faq__chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="faq__a" id="faq1" role="region"><div><p>100% desi cow dung, crop residue and leaves, broken down by earthworms (red wigglers).</p></div></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq2"><span>Which crops can I use it on?</span><svg class="faq__chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="faq__a" id="faq2" role="region"><div><p>Vegetables, fruit trees, flowers, nursery seedlings, potted plants and field crops, at any stage.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false" aria-controls="faq3"><span>Do you take bulk orders?</span><svg class="faq__chev" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="faq__a" id="faq3" role="region"><div><p>Yes, farms and nurseries are welcome. <a href="index.html?need=bulk#enquiry">Send us an enquiry</a> and we will share a price.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="readycard">
+      <img src="assets/pack-garden.jpg" alt="" width="66" height="80">
+      <div>
+        <h2 data-i18n="ready">Ready for your soil?</h2>
+        <p><span id="ctaPack">5 kg</span> <span data-i18n="pack">pack</span> · <span id="ctaUnit">₹399</span> <span data-i18n="each">each</span></p>
+      </div>
+      <button class="btn btn--cream" id="buyNow2"><span data-i18n="buynow">Buy now</span> · <span class="js-price">₹399</span></button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="warli-row warli-row--foot" aria-hidden="true">
+    <svg class="t"><use href="#w-crop"/></svg><svg class="t"><use href="#w-harvest"/></svg><svg class="w"><use href="#w-cow"/></svg><svg class="t"><use href="#w-tree"/></svg>
+    <svg class="h"><use href="#w-hut"/></svg><svg class="f"><use href="#w-feed"/></svg><svg class="g"><use href="#w-grass"/></svg><svg class="p"><use href="#w-plough"/></svg>
+    <svg class="t"><use href="#w-tree"/></svg><svg class="t"><use href="#w-carrier"/></svg><svg class="t"><use href="#w-crop"/></svg><svg class="g"><use href="#w-grass"/></svg><svg class="t"><use href="#w-tree"/></svg>
+  </div>
+  <div class="wrap foot__bar">
+    <a href="index.html" class="brand brand--sm"><img src="assets/logo.png" alt="" width="28" height="28"><span data-i18n="brand">Krushi Pranali</span></a>
+    <p class="foot__contact"><a href="tel:+9185121369">+91 8512 1369</a><span aria-hidden="true">·</span><a href="https://wa.me/9185121369?text=Namaskar%2C%20I%E2%80%99d%20like%20to%20know%20about%20Vermicompost." target="_blank" rel="noopener">WhatsApp</a></p>
+    <small>© 2026 <span data-i18n="brand">Krushi Pranali</span></small>
+  </div>
+</footer>
+
+<!-- ===== BAG DRAWER + CHECKOUT ===== -->
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="bag" aria-label="Bag" aria-hidden="true">
+  <div class="drawer__head">
+    <h2><span data-i18n="yourbag" id="hBag">Your bag</span><span data-i18n="checkout" id="hCo" hidden>Checkout</span></h2>
+    <button class="x" data-close aria-label="Close">×</button>
+  </div>
+
+  <div class="drawer__body" id="bagView">
+    <ul class="bagList" id="bagList"></ul>
+    <p class="empty" id="bagEmpty" data-i18n="empty">Your bag is empty.</p>
+  </div>
+  <div class="drawer__foot" id="bagFoot">
+    <div class="sum"><span data-i18n="subtotal">Subtotal</span><b id="bagSubtotal">₹0</b></div>
+    <div class="sum sum--muted"><span data-i18n="shipping">Delivery</span><span id="bagShip">—</span></div>
+    <div class="sum sum--big"><span data-i18n="total">Total</span><b id="bagTotal">₹0</b></div>
+    <button class="btn btn--green btn--block" id="toCheckout" data-i18n="checkout">Checkout</button>
+  </div>
+
+  <form class="drawer__body form co" id="checkout" hidden novalidate autocomplete="off">
+    <button type="button" class="back" id="backToBag">← <span data-i18n="backbag">Back to bag</span></button>
+    <div class="summary" id="summary" aria-label="Order summary"></div>
+
+    <h3 class="co__h"><i>1</i><span data-i18n="co.details">Delivery details</span></h3>
+    <label><span data-i18n="co.name">Full name</span><input name="kp_name" required placeholder="e.g. Ramesh Patil" data-ph="co.phname" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></label>
+    <label><span data-i18n="co.phone">Mobile number</span><input name="kp_phone" required inputmode="numeric" pattern="[6-9][0-9]{4} [0-9]{5}" maxlength="11" placeholder="98765 43210" data-ph="co.phphone" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></label>
+    <label><span data-i18n="co.address">Address</span><input name="kp_address" required placeholder="House no., street, landmark" data-ph="co.phaddress" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></label>
+    <div class="row2">
+      <label><span data-i18n="co.city">City / Village</span><input name="kp_city" required placeholder="e.g. Baramati" data-ph="co.phcity" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></label>
+      <label><span data-i18n="co.pin">PIN code</span><input name="kp_pin" required inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="6-digit PIN" data-ph="co.phpin" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></label>
+    </div>
+
+    <h3 class="co__h"><i>2</i><span data-i18n="payment">Payment</span></h3>
+    <fieldset class="pay">
+      <legend class="sr">Payment method</legend>
+      <label class="radio"><input type="radio" name="pay" value="UPI" checked><span><b>UPI</b><small>GPay, PhonePe, Paytm</small></span></label>
+      <label class="radio"><input type="radio" name="pay" value="COD"><span><b data-i18n="co.cod">Cash on delivery</b><small data-i18n="co.cod.s">Pay when it arrives</small></span></label>
+      <label class="radio"><input type="radio" name="pay" value="Card"><span><b data-i18n="co.card">Card</b><small data-i18n="co.card.s">Debit or credit</small></span></label>
+    </fieldset>
+
+    <div class="co__foot">
+      <div class="sum sum--big"><span data-i18n="total">Total</span><b id="coTotal">₹0</b></div>
+      <button class="btn btn--green btn--block" type="submit" data-i18n="placeorder">Place order</button>
+    </div>
+  </form>
+
+  <div class="drawer__body done" id="orderDone" hidden>
+    <div class="tick">✓</div>
+    <h3 data-i18n="thanks">Order placed!</h3>
+    <p id="orderMsg"></p>
+    <button class="btn btn--green btn--block" data-close data-i18n="continue">Continue shopping</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js?v=17"></script>
+</body>
+</html>
